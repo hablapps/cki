@@ -1,0 +1,11 @@
+- [ ] Identificar una API soportada para consultar la disponibilidad runtime de un DAP antes de enviar QSQL (el catálogo de metadata no confirma su estado).
+- [ ] Explorar la ejecución con q local (`q -q`, actualmente stateless) y una posible alternativa stateful.
+- [ ] Determinar si varios DAP de una misma assembly/instancia comparten memoria.
+- [ ] Definir la selección para targets con varios DAP: elegir uno libre si comparten memoria o establecer una asociación estable si no.
+- [ ] Confirmar la semántica de `scope.affinity="soft"`, incluido si permite fallback a otros DAP.
+- [ ] Explorar el límite de datos de respuesta en QSQL y Scratchpad, tanto el impuesto por el servidor como el configurable desde el cliente.
+- [ ] Comprobar en Insights >=1.20 si el rol `insights.query.backtrace` hace que la respuesta QSQL incluya el backtrace; si es así, priorizarlo frente a observabilidad.
+- [ ] Validar en qué versiones de Insights está disponible `/observe/v1/logs`.
+- [ ] Determinar los permisos necesarios para consultar `/observe/v1/logs`.
+- [ ] Medir la latencia de publicación de logs de backtrace en despliegues remotos y confirmar si bastan los reintentos actuales.
+- [ ] Comprobar en despliegues remotos que `/observe/v1/logs` admite `pod` y `level=INFO` para Scratchpad y DAPs, y medir cuánto retrasa cada query la lectura de prints.

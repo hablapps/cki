@@ -1,0 +1,64 @@
+{
+  "_doc": "Respuestas reales de KX Insights local 1.19.8 (perfil local, DAP demo/hdb) capturadas el 2026-12-12 y 2026-12-14. 'query' es la query original del usuario; 'suffix' el sufijo .ckidl_<suffix> usado por wrap_classification_query (null si se envió sin wrapper, KX_RAW=1). helpers.q son los helpers q que llevaban esas respuestas; no cambia con CLASSIFICATION_HELPERS.",
+  "scratchpad_nested_wrapped": {
+    "mode": "scratchpad",
+    "query": "f:{x+`a}; g:{f x}; g 1",
+    "suffix": "d50c63dc161f",
+    "envelope": "scratchpad_nested_wrapped_envelope.json"
+  },
+  "scratchpad_raw": {
+    "mode": "scratchpad",
+    "query": "{x+`a} 1",
+    "suffix": null,
+    "response": "scratchpad_raw_response.json"
+  },
+  "qsql_lambda_wrapped": {
+    "mode": "qsql",
+    "query": "{x+`a} 1",
+    "suffix": "cabe62489ff2",
+    "envelope": "qsql_lambda_wrapped_envelope.json",
+    "logs": "qsql_lambda_wrapped_logs.json"
+  },
+  "qsql_lambda_raw": {
+    "mode": "qsql",
+    "query": "{x+`a} 1",
+    "suffix": null,
+    "response": "qsql_lambda_raw_response.json",
+    "logs": "qsql_lambda_raw_logs.json"
+  },
+  "qsql_multiline_wrapped": {
+    "mode": "qsql",
+    "query": "a:1;\nb:`x;\na+b",
+    "suffix": "57076b7a364d",
+    "envelope": "qsql_multiline_wrapped_envelope.json",
+    "logs": "qsql_multiline_wrapped_logs.json"
+  },
+  "qsql_string_prefix_wrapped": {
+    "mode": "qsql",
+    "query": "S:\"a\\nb\"; {x+`a} 1",
+    "suffix": "2c27bf5474fb",
+    "envelope": "qsql_string_prefix_wrapped_envelope.json",
+    "logs": "qsql_string_prefix_wrapped_logs.json"
+  },
+  "qsql_multiline_raw": {
+    "mode": "qsql",
+    "query": "a:1;\nb:a+`x;\nb",
+    "suffix": null,
+    "response": "qsql_multiline_raw_response.json",
+    "logs": "qsql_multiline_raw_logs.json"
+  },
+  "qsql_multiline_lambda_raw": {
+    "mode": "qsql",
+    "query": "{[x]\n  y:x+1;\n  y+`a}[1]",
+    "suffix": null,
+    "response": "qsql_multiline_lambda_raw_response.json",
+    "logs": "qsql_multiline_lambda_raw_logs.json"
+  },
+  "qsql_multiline_lambda_wrapped": {
+    "mode": "qsql",
+    "query": "{[x]\n  y:x+1;\n  y+`a}[1]",
+    "suffix": "cb8d084fbe58",
+    "envelope": "qsql_multiline_lambda_wrapped_envelope.json",
+    "logs": "qsql_multiline_lambda_wrapped_logs.json"
+  }
+}

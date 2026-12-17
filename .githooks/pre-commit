@@ -1,0 +1,6 @@
+#!/bin/sh
+# Offline suites; see TESTING.md.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+python3 -m unittest discover
+python3 test_ckidl.py

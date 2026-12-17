@@ -1,0 +1,1 @@
+{"header":{"auditID":"b54b1b07-9b01-4f91-b9ee-6b41e1e917d6","corr":"fd339f69-7d6e-4cb4-af1f-a528f51ea4e1","logCorr":"b54b1b07-9b01-4f91-b9ee-6b41e1e917d6","rcvTS":"2026-12-14T10:21:54.058000000","http":"json","api":".kxi.qsql","refVintage":-9223372036854775807,"rc":6,"ac":11,"ai":"Unexpected error (type) encountered executing .kxi.qsql"},"payload":[]}

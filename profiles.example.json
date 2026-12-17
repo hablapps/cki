@@ -1,0 +1,7 @@
+{
+  "default": "dev",
+  "profiles": {
+    "dev": {"host": "https://kx.dev.example.com", "realm": "insights"},
+    "prod": {"host": "https://kx.example.com", "realm": "insights", "client_id": "insights-app"}
+  }
+}
